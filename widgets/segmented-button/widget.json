@@ -33,7 +33,12 @@
       "default": "Actual"
     }
   },
-  "methods": {},
+  "methods": {
+  "getSelectedValue": {
+    "description": "Returns the currently selected segment.",
+    "returnType": "string"
+  }
+},
   "events": {
     "onSelect": {
       "description": "Fired when a segment is selected."
