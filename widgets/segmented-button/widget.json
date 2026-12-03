@@ -1,0 +1,47 @@
+{
+  "id": "com.csiro.segmentedbutton.dev",
+  "version": "1.0.0",
+  "name": "Segmented Button DEV",
+  "description": "Development version of the SAC segmented button widget.",
+  "newInstancePrefix": "segmentedButtonDev",
+  "vendor": "CSIRO",
+  "supportsExport": true,
+  "webcomponents": [
+    {
+      "kind": "main",
+      "tag": "com-csiro-segmented-button",
+      "url": "https://simonlaws.github.io/SAC-custom-widgets/dev/widgets/segmented-button/widget.js",
+      "integrity": "",
+      "ignoreIntegrity": true
+    }
+  ],
+  "properties": {
+    "width": {
+      "type": "integer",
+      "default": 360
+    },
+    "height": {
+      "type": "integer",
+      "default": 60
+    },
+    "options": {
+      "type": "string",
+      "default": "[\"Actual\",\"Budget\",\"Forecast\"]"
+    },
+    "selectedValue": {
+      "type": "string",
+      "default": "Actual"
+    }
+  },
+  "methods": {
+  "getSelectedValue": {
+    "description": "Returns the currently selected segment.",
+    "returnType": "string"
+  }
+},
+  "events": {
+    "onSelect": {
+      "description": "Fired when a segment is selected."
+    }
+  }
+}
