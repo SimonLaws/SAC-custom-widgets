@@ -74,7 +74,14 @@
 
             this.render();
         }
-
+                /**
+         * Returns the currently selected segment.
+         *
+         * @returns {string} The selected segment value.
+         */
+        getSelectedValue() {
+            return this._selectedValue;
+        }
         render() {
             const container = this.shadowRoot.querySelector(".container");
 
