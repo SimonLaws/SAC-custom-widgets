@@ -9,7 +9,7 @@
   "webcomponents": [
     {
       "kind": "main",
-      "tag": "com-csiro-segmented-button",
+      "tag": "com-csiro-segmented-button-dev",
       "url": "https://simonlaws.github.io/SAC-custom-widgets/dev/widgets/segmented-button/widget.js",
       "integrity": "",
       "ignoreIntegrity": true
