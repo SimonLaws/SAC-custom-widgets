@@ -46,7 +46,7 @@
                     }
 
                     .segment.selected {
-                       background: #e5eb34;
+                       background: #06d4b1;
                        color: white;
                     }
                 </style>
