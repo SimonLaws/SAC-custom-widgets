@@ -1,0 +1,47 @@
+{
+  "id": "com.csiro.segmentedbutton",
+  "version": "1.0.0",
+  "name": "Segmented Button",
+  "description": "Segmented button selector for SAP Analytics Cloud.",
+  "newInstancePrefix": "segmentedButton",
+  "vendor": "CSIRO",
+  "supportsExport": true,
+  "webcomponents": [
+    {
+      "kind": "main",
+      "tag": "com-csiro-segmented-button",
+      "url": "https://simonlaws.github.io/SAC-custom-widgets/prod/widgets/segmented-button/widget.js",
+      "integrity": "",
+      "ignoreIntegrity": true
+    }
+  ],
+  "properties": {
+    "width": {
+      "type": "integer",
+      "default": 360
+    },
+    "height": {
+      "type": "integer",
+      "default": 60
+    },
+    "options": {
+      "type": "string",
+      "default": "[\"Actual\",\"Budget\",\"Forecast\"]"
+    },
+    "selectedValue": {
+      "type": "string",
+      "default": "Actual"
+    }
+  },
+  "methods": {
+    "getSelectedValue": {
+      "description": "Returns the currently selected segment.",
+      "returnType": "string"
+    }
+  },
+  "events": {
+    "onSelect": {
+      "description": "Fired when a segment is selected."
+    }
+  }
+}
