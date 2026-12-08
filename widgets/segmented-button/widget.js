@@ -46,7 +46,7 @@
                     }
 
                     .segment.selected {
-                       background: #06d4b1;
+                       background: #cc1dc3;
                        color: white;
                     }
                 </style>
@@ -121,6 +121,6 @@
         }
     }
 
-    customElements.define("com-csiro-segmented-button", SegmentedButton);
+    customElements.define("com-csiro-segmented-button-dev", SegmentedButton);
 
 })();
