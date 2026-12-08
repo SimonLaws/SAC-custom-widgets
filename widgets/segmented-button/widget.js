@@ -121,6 +121,6 @@
         }
     }
 
-    customElements.define("com-csiro-segmented-button-dev", SegmentedButton);
+    customElements.define("com-csiro-segmented-button", SegmentedButton);
 
 })();
